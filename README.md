@@ -1,6 +1,6 @@
 # Reza Nour
 
-I build AI systems end to end and I'm working my way into robotics. Before that I spent nine years in 3D and VFX at Electronic Arts, Mill Film and Crafty Apes, writing Python tools and procedural systems for artists. I'm based in Atlanta and open to relocating.
+I build AI systems end to end and I'm working my way into robotics. Before that I spent nine years in 3D and visual effects, including Electronic Arts, Mill Film and Crafty Apes. At Mill Film I wrote Python tools for artists. I'm based in Atlanta and open to relocating.
 
 ## What I'm building
 
@@ -22,4 +22,4 @@ Python, TypeScript, JavaScript, Swift, SQL, MuJoCo, NumPy, Cloudflare, Maya, Hou
 
 - [whitebeltstudio.com](https://whitebeltstudio.com)
 - [ArtStation](https://www.artstation.com/moart)
-- [LinkedIn](https://www.linkedin.com/in/mo-r-b1622946)
+- [LinkedIn](https://www.linkedin.com/in/reza-n-b1622946)
