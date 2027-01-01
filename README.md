@@ -2,24 +2,31 @@
 
 # Reza Nour
 
-I build AI systems end to end and I'm working my way into robotics. Before that I spent nine years in 3D and visual effects, including Electronic Arts, Mill Film and Crafty Apes. At Mill Film I wrote Python tools for artists. I'm based in Atlanta and open to relocating.
+I build AI products and the software around them, and I'm building a simulated humanoid robot that steps to catch itself when it's pushed. Before this I spent nine years in 3D and visual effects, including Electronic Arts, Mill Film and Crafty Apes.
+
+I'm open to roles in robotics, AI engineering and forward deployed engineering. I'm based in Atlanta, open to relocating, and can start right away. Email me at [steadyangle@gmail.com](mailto:steadyangle@gmail.com).
 
 ## What I'm building
 
-- **[Humanoid robot simulation](https://github.com/steadyangle/humanoid-robot-simulation)** (early prototype): a 35 kg humanoid in MuJoCo with 61 joints, 43 motors, tendon-style hands and closed-form arm and leg IK. Its balance controller uses only a tilt sensor and joint encoders and recovers from sharp pushes, taking a step when it needs to. Walking is next.
+- **[Humanoid robot simulation](https://github.com/steadyangle/humanoid-robot-simulation)**: a 35 kg humanoid that balances using only what a real robot could sense on board. Pushed with 200 N from the front or back, it recovered 12 of 12 times with stepping on and 0 of 12 with stepping off. It does not walk yet.
 - **[Push test for simulated robots](https://github.com/steadyangle/mujoco-push-test)**: open source Python that finds the strongest push a robot recovers from, from eight sides. It runs on the Unitree G1 and is checked against answers worked out by hand.
-- **ELVARA**, at [White Belt Lab](https://whitebeltstudio.com): an AI assistant for calendar, email, research and fact-checking in one streaming conversation. I'm the sole architect, and I direct AI coding agents through design, review, testing and release.
-- **Language models**: seven language-analysis models, from sentence structure to coreference and emotion, sharing one frozen DeBERTa-v3-large encoder. Together they add about 40 MB to a 1.7 GB encoder.
+- **ELVARA**, live at [whitebeltstudio.com](https://whitebeltstudio.com): an AI assistant for calendar, email, research and fact-checking in one conversation, with accounts, video meetings and paid plans. I built and launched it alone.
+- **Depot operations app**: one app for a whole repair depot. It receives units from a scan, finds parts down to the rack on a 2D and 3D floor map, and plays back the day on one board. It has more than 2,000 automated tests. It runs on sample data and is not in daily use yet.
+- **Tracewright**: a circuit board app that simulates a drawn circuit and lights up the parts most likely to have failed. Its simulator passes all 15 hand-calculated checks. It has not been tried on a real board yet.
+- **Language models**: I trained seven models that read a sentence and work out its grammar, who and what it refers to, and the emotion in it. They are built on DeBERTa-v3, an open model from Microsoft.
 - **Hardware diagnostics**: software that talks to payment terminals and runs live keypad tests on the bench.
-- **Tracewright** (in progress): a circuit board app I'm building toward learning boards from their schematics and highlighting likely failure points in 2D and 3D.
 
 ## Before AI
 
-Technical animation and Python rigging tools at Mill Film, digital doubles and grooming at Crafty Apes, and real-time characters for Frostbite at EA.
+At Mill Film I wrote a Python tool that used motion capture to animate the robot's hanging wires and cables in Finch, starring Tom Hanks. I made digital doubles and groomed hair at Crafty Apes, and built characters for EA's Frostbite engine.
+
+## How I work
+
+I design the systems and direct AI coding agents through design, review, testing and release. The source code of my own products is private. I'm happy to walk through it on a call.
 
 ## Tools
 
-Python, TypeScript, JavaScript, Swift, SQL, MuJoCo, NumPy, Cloudflare, Maya, Houdini, ZBrush, Git
+Python, TypeScript, JavaScript, React, Swift, SQL, MuJoCo, NumPy, Cloudflare, Maya, Houdini, ZBrush, Git
 
 ## Links
 
