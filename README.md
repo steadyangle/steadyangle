@@ -1,4 +1,4 @@
-<a href="https://github.com/steadyangle/humanoid-robot-simulation"><picture><source type="image/avif" srcset="media/robot-six-pushes.avif"><img src="media/robot-six-pushes.webp" alt="My simulated humanoid robot is pushed six times from different sides, one second apart, steps to catch itself and ends standing."></picture></a>
+<a href="https://github.com/steadyangle/humanoid-robot-simulation"><picture><source type="image/avif" srcset="media/robot-six-pushes.avif"><img src="media/robot-six-pushes.webp" alt="A yellow hand pushes my simulated humanoid robot six times from different sides, one second apart. Its eyes widen at each push, it steps to catch itself and ends standing, with smiling eyes."></picture></a>
 
 # Reza Nour
 
