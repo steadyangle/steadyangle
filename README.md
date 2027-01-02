@@ -14,7 +14,7 @@ I'm open to roles in robotics, AI engineering and forward deployed engineering. 
 - **[Warehouse builder](https://github.com/steadyangle/warehouse-builder)**: software for designing a warehouse. You draw the floor as a plan, and the same floor opens in 3D. It counts the pallet positions and warns you about mistakes, such as goods left in a lane. Nobody outside my own work uses it yet.
 - **Depot operations app**: one app for a whole repair depot. It receives units from a scan, finds parts down to the rack on a 2D and 3D floor map, and plays back the day on one board. It has more than 2,000 automated tests. It runs on sample data and is not in daily use yet.
 - **Tracewright**: a circuit board app that simulates a drawn circuit and lights up the parts most likely to have failed. Its simulator passes all 15 hand-calculated checks. It has not been tried on a real board yet.
-- **Language models**: I trained seven models that read a sentence and work out its grammar, who and what it refers to, and the emotion in it. They are built on DeBERTa-v3, an open model from Microsoft.
+- **[Language models](https://github.com/steadyangle/message-understanding)**: I trained seven models that read a sentence and work out its grammar, who and what it refers to, and the emotion in it. They are built on DeBERTa-v3, an open model from Microsoft.
 - **Hardware diagnostics**: software that talks to payment terminals and runs live keypad tests on the bench.
 
 ## Before AI
